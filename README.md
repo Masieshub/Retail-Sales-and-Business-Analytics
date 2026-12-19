@@ -32,6 +32,7 @@ The database consists of four related tables:
 | Products | Stores product details, categories and prices. |
 | Orders | Records customer orders and order dates. |
 | OrderDetails | Stores individual products, quantities and transaction prices for each order. |
+
 ### Entity Relationship Diagram (ERD)
 
 The diagram below illustrates the structure of the Retail Sales Database, showing the four tables,
@@ -95,15 +96,21 @@ Based on the sample dataset:
 These findings apply only to the sample dataset and should not be interpreted as actual retail market trends.
 
 ## Project Structure
+## Project Structure
 
 ```text
 Retail-Sales-and-Business-Analytics/
 │
 ├── README.md
 │
-└── SQL/
-    └── RetailSalesDB.sql
-```
+├── SQL/
+│   └── RetailSalesDB.sql
+│
+├── Documentation/
+│   └── Database-ERD.png
+│
+├── .gitattributes
+└── .gitignore
 
 ## How to Run the Project
 
