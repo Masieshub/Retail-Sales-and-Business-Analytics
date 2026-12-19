@@ -32,6 +32,12 @@ The database consists of four related tables:
 | Products | Stores product details, categories and prices. |
 | Orders | Records customer orders and order dates. |
 | OrderDetails | Stores individual products, quantities and transaction prices for each order. |
+### Entity Relationship Diagram (ERD)
+
+The diagram below illustrates the structure of the Retail Sales Database, showing the four tables,
+their attributes, primary keys, foreign keys, and relationships.
+
+![Retail Sales Database ERD](Documentation/Database-ERD.png)
 
 ### Database Relationships
 
